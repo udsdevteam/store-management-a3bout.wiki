@@ -1,2 +1,2 @@
 # Application Flow
-![](sotre-management-a3bout/proto_type/a3bout-recipe-app-flow.png)
+![](store-management-a3bout/proto_type/a3bout-recipe-app-flow.png)
