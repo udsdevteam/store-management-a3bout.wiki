@@ -1,2 +1,2 @@
 # Application Flow
-![](/udsdevteam/store-management-a3bout/a3bout-recipe-app-flow)
+![](sotre-management-a3bout/proto_type/a3bout-recipe-app-flow.png)
