@@ -1,1 +1,1 @@
-sotre-management-a3bout wiki
+store-management-a3bout wiki
